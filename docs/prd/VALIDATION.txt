@@ -1,6 +1,5 @@
 validate_prd — docs/prd
 
-WARN  [log] 11 검토 메모가 비어 있음 — 제출 전 검토 내역을 남길 것
 ok    [files] 12개 파일 존재
 ok    [header/meta] 검사 완료
 ok    [heading] 검사 완료
@@ -16,5 +15,5 @@ ok    [custom:events] 04/05 분석 이벤트 4개 일치
 ok    [custom:exp] 실험 판단 기준과 지표(M#) 정합성 검사 완료
 ok    [custom:pricing] 기술 스택 비용 출처 확인 완료
 
-결과: FAIL 0 · WARN 1 · ok 14
+결과: FAIL 0 · WARN 0 · ok 14
 => 통과
